@@ -7,7 +7,7 @@ pkg-config --cflags glib-2.0
 pkg-config --cflags bdw-gc
 ~~~
 
-will run without error.
+can run without error.
 
 ### Debian-based
 
