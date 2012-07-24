@@ -1,1 +1,1 @@
-Welcome to the clojurec wiki!
+Welcome to the ClojureC wiki!
