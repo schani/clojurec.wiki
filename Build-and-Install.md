@@ -73,7 +73,7 @@ sheetrock on them yet, and there are lots of exposed wires:
     lein run -c src/cljc/cljc/core.cljc cljc.core run run
     lein run -c ~/temp/foo.cljc cljc.user run run
     lein run -d cljc.user/-main run
-    cd run
+    cd run/c
     make
 
 > Some notes on the above commands:
