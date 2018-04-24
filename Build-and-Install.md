@@ -58,8 +58,7 @@ Have that foo.cljc file contain:
 
 (defn -main
   [& args]
-  (doseq [arg args]
-    (pr arg "\n")))
+  (apply println args))
 ```
 
 
