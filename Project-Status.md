@@ -24,6 +24,8 @@ Forked off of a version of ClojureScript circa 2012 (prior to Clojure and Clojur
 
 * No support for "modern" Clojure language features such as transducers
 
+* No **eval**
+
 * Limited optimization, really only as demanded by the language
 
     For example, **loop**/**recur** is turned into a real loop.
