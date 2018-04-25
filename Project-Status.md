@@ -16,7 +16,7 @@ Forked off of a version of ClojureScript circa 2012 (prior to Clojure and Clojur
 
 * An implementation of the Boehm Garbage Collector (GC)
 
-* Incomplete (not-completely-threadsafe) real threading
+* Incomplete support for native threads
 
     Exception handling currently uses two global variables (could be replaced with thread-local vars?).
 
